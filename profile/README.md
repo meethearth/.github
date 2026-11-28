@@ -1,3 +1,3 @@
-# Hearth is built by Inert Labs
+# Hearth: Room Thermostat
 
-Hearth's code lives at **[github.com/inertlabs](https://github.com/inertlabs)**.
+Hearth is made by Inert Labs. Its code lives at **[github.com/inertlabs](https://github.com/inertlabs)**.
